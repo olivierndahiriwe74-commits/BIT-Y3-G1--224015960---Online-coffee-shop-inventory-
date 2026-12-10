@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Error</title><link rel="stylesheet" href="css/style.css"></head><body><div class="auth-wrap"><div class="auth-card"><h1>Something went wrong</h1><p><?= e($errorMessage ?? 'An unexpected error occurred.') ?></p><a class="btn primary" href="index.php">Return to application</a></div></div></body></html>
