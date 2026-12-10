@@ -22,11 +22,6 @@ No Laravel, React, Vue or Bootstrap is used.
 8. Choose **Create an account**. The first registered account becomes the administrator. Later registrations are staff accounts.
 9. Sign in and explore the dashboard.
 
-### Existing installation upgrade (keep your current data)
-If you are replacing an older BrewStock folder and already have the `coffee_inventory` database, do NOT re-import `schema.sql` or `seed.sql`. Back up the database in phpMyAdmin, then import `database/migrations/2026_12_07_add_total_amount.sql` once. This replaces the previously added `customer_name` column with a manually entered `total_amount` column. Do not import this migration more than once.
-
-If your project folder has a different name, update `BASE_URL` in `config/config.php` (the application currently uses relative page/API paths, so this setting is informational).
-
 ## 3. Database
 The schema contains the four core entities:
 - `users`: login identity, password hash and role
